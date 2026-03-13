@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gowtham Nayak M | DevOps Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI, sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+background:#020617;
+padding:20px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+}
+
+header h1{
+color:#38bdf8;
+}
+
+nav a{
+margin-left:20px;
+text-decoration:none;
+color:white;
+font-weight:500;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero h2{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+margin-top:10px;
+font-size:18px;
+color:#cbd5f5;
+}
+
+.hero button{
+margin-top:25px;
+padding:12px 30px;
+border:none;
+background:#38bdf8;
+color:black;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero button:hover{
+background:#0ea5e9;
+}
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:40px;
+font-size:32px;
+color:#38bdf8;
+}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.skill-card{
+background:#1e293b;
+padding:25px;
+border-radius:10px;
+text-align:center;
+transition:0.3s;
+}
+
+.skill-card:hover{
+transform:translateY(-10px);
+background:#334155;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.project-card{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:scale(1.05);
+background:#334155;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact p{
+margin:10px 0;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>Gowtham Nayak M</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+
+<section class="hero">
+
+<h2>Hello, I'm <span>Gowtham Nayak M</span></h2>
+
+<p>DevOps & Cloud Enthusiast | AWS | Docker | Maven | Tomcat</p>
+
+<p>I build scalable applications and deploy them using modern DevOps tools.</p>
+
+<button onclick="location.href='#projects'">View My Work</button>
+
+</section>
+
+
+<section id="skills">
+
+<h2 class="section-title">DevOps Skills</h2>
+
+<div class="skills">
+
+<div class="skill-card">
+<h3>AWS</h3>
+<p>EC2, S3, IAM, Cloud Deployment</p>
+</div>
+
+<div class="skill-card">
+<h3>Docker</h3>
+<p>Containerization & Deployment</p>
+</div>
+
+<div class="skill-card">
+<h3>Maven</h3>
+<p>Java Build Automation</p>
+</div>
+
+<div class="skill-card">
+<h3>Tomcat</h3>
+<p>Java Web Application Deployment</p>
+</div>
+
+<div class="skill-card">
+<h3>Git & GitHub</h3>
+<p>Version Control & CI Workflow</p>
+</div>
+
+<div class="skill-card">
+<h3>Linux</h3>
+<p>Server Management & Commands</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+<h3>AWS S3 Static Website</h3>
+<p>Hosted a static website using Amazon S3 with public access configuration.</p>
+</div>
+
+<div class="project-card">
+<h3>Maven Java Web App</h3>
+<p>Built and deployed a Java web application using Maven and Apache Tomcat.</p>
+</div>
+
+<div class="project-card">
+<h3>DevOps CI/CD Pipeline</h3>
+<p>Integrated GitHub with automated build and deployment workflow.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="contact">
+
+<p><strong>Name:</strong> Gowtham Nayak M</p>
+<p><strong>Email:</strong> gowthamnayakm06@gmail.com</p>
+<p><strong>Phone:</strong> 9353680869</p>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>© 2026 Gowtham Nayak M | DevOps Portfolio</p>
+
+</footer>
+
+</body>
+</html>
